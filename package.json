@@ -19,7 +19,7 @@
     "react-helmet": "6.1.0"
   },
   "devDependencies": {
-    "prettier": "3.10.1"
+    "prettier": "3.10.2"
   },
   "engines": {
     "node": "24.x"
