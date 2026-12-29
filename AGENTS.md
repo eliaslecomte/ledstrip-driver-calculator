@@ -13,4 +13,7 @@ Small Gatsby 5 site that calculates the power supply an LED strip needs.
 - `npm run format` also touches files that were never formatted. Leave
   unrelated formatting out of your change.
 
+Before finishing work, follow the
+[apply-guidelines skill](.agents/skills/apply-guidelines/SKILL.md).
+
 Read `.agents/skills/update-dependencies/SKILL.md` before updating dependencies.
